@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><clipPath id="c"><circle cx="100" cy="100" r="100"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="200" height="200" fill="#DCE7FB"/>
+<path d="M50 100C40 42 78 16 104 16c30 0 62 24 48 86 6 28 0 48-12 58H62c-12-10-18-32-12-60z" fill="#E3A94B"/>
+<path d="M18 204c4-34 38-50 64-54h36c26 4 60 20 64 54z" fill="#D8262F"/>
+<path d="M82 150h36l-10 28H92z" fill="#fff"/>
+<path d="M80 150l20 40-10 14-26-44zM120 150l-20 40 10 14 26-44z" fill="#B71C26"/>
+<rect x="90" y="130" width="20" height="26" rx="9" fill="#EDBBA0"/>
+<ellipse cx="100" cy="97" rx="35" ry="41" fill="#F6CDB4"/>
+<path d="M63 92C58 54 88 40 108 42c26 2 36 24 30 50-8-20-22-30-44-30-14 2-26 12-31 30z" fill="#E3A94B"/>
+<path d="M60 96c-8 8-8 30 0 46-8-4-12-18-10-36z" fill="#E3A94B"/>
+<path d="M140 96c8 8 8 30 0 46 8-4 12-18 10-36z" fill="#E3A94B"/>
+<ellipse cx="86" cy="99" rx="3.4" ry="3.8" fill="#3A2A22"/><ellipse cx="114" cy="99" rx="3.4" ry="3.8" fill="#3A2A22"/>
+<path d="M79 90q7-4 14 0M107 90q7-4 14 0" stroke="#B8822F" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M85 114q15 17 30 0q-15 6-30 0z" fill="#fff" stroke="#C4574F" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="78" cy="110" r="6" fill="#F4A6A0" opacity=".45"/><circle cx="122" cy="110" r="6" fill="#F4A6A0" opacity=".45"/>
+<circle cx="64" cy="112" r="3.5" fill="#E8C16B"/><circle cx="136" cy="112" r="3.5" fill="#E8C16B"/>
+</g></svg>
