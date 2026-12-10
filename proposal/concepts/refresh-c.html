@@ -1,0 +1,40 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>רענון C - בדיקת זכאות ראשונה</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="home.css?v=2">
+<style>
+body{background:var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:1fr 470px;gap:50px;align-items:center;padding-top:30px;padding-bottom:50px}
+h1{font-size:48px}h1 em{font-style:normal;color:var(--coral)}
+.hero p{font-size:21px;color:#555;margin:20px 0 26px;max-width:520px}
+.who{display:flex;gap:16px;align-items:center;background:#fff;border-radius:var(--r);padding:14px 18px;max-width:470px;box-shadow:0 8px 24px rgba(0,0,0,.05)}
+.who img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:#eee}
+.who q{font-size:17px;line-height:1.35;quotes:none;font-weight:600}.who small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.quiz{background:#fff;border-radius:28px;padding:32px;box-shadow:0 24px 60px rgba(11,95,223,.15)}
+.prog{display:flex;gap:6px;margin-bottom:22px}.prog b{height:6px;flex:1;border-radius:3px;background:var(--line)}.prog b.on{background:var(--blue)}
+.quiz h3{font-size:28px;margin-bottom:6px}.quiz .q{color:#666;margin-bottom:20px}
+.opt{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:right;padding:16px 20px;border:2px solid var(--line);border-radius:14px;font-weight:700;font-size:19px;margin-bottom:10px;transition:.2s}
+.opt:hover,.opt.sel{border-color:var(--blue);background:var(--tint);color:var(--blue)}
+.opt i{opacity:0}.opt.sel i{opacity:1}
+.quiz .next{margin-top:10px;width:100%;justify-content:center}
+.stories{padding:20px 0 60px}.stories h2{font-size:34px;margin-bottom:20px}
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.st{background:#fff;border-radius:var(--r);padding:24px;font-size:17px;line-height:1.55}.st b{display:block;margin-top:12px;color:var(--blue);font-size:15px}
+.st:before{content:"\201D";font-size:56px;line-height:.6;color:var(--coral);display:block;font-weight:800}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}h1{font-size:42px}.sg{grid-template-columns:1fr}.nav ul{display:none}}
+</style></head><body class="t-c">
+<header class="wrap nav"><img class="logo" src="assets/logo.png" alt="לבנת פורן">
+<ul><li>תחומי פעילות</li><li>מחלות וזכויות</li><li>סיפורי לקוחות</li><li>מגזין</li><li>אודות</li></ul><a class="phone" href="#"><i data-i="phone"></i> 03-5430302</a></header>
+<section class="hero"><div class="wrap">
+<div><span class="eyebrow">בדיקה ראשונית, בחינם</span><h1>רוצה לדעת מה הזכויות הרפואיות<br><em>העשויות להגיע לך?</em></h1>
+<p>באמצעות מספר שאלות קצרות, ניתן לבדוק היתכנות לזכויות רפואיות.</p>
+<div class="who"><img src="assets/livnat.png" alt=""><div><q>לא עוד תיק, בן אדם. לא עוד לקוח, מישהו שרצינו באמת לעזור לו.</q><small>מלקוחות החברה</small></div></div></div>
+<div class="quiz" id="quiz"><div class="prog"><b class="on"></b><b></b><b></b><b></b></div>
+<h3>מהו הגיל של מבקש השירות?</h3><p class="q">שאלה 1 מתוך 4</p>
+<button class="opt"><span>גילאי 0-18</span><i data-i="check"></i></button>
+<button class="opt"><span>18 עד גיל פרישה</span><i data-i="check"></i></button>
+<button class="opt"><span>מעל גיל פרישה</span><i data-i="check"></i></button>
+<button class="btn coral next">כן! אני רוצה לדעת <i data-i="arrow"></i></button></div>
+</div></section>
+
+<div id="rest"></div><script>window.HOME_SKIP=['quiz']</script><script src="icons.js"></script><script src="home.js?v=2"></script>
+<script>document.querySelectorAll('.opt').forEach(function(o){o.onclick=function(){document.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel')});o.classList.add('sel')}})</script>
+</body></html>

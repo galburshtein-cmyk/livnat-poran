@@ -1,0 +1,61 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>צ׳אט בהירו A - שאלה במרכז</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="home.css?v=2"><link rel="stylesheet" href="hero-chat.css?v=4">
+<style>
+.hc{background:radial-gradient(circle at 1px 1px,rgba(11,95,223,.13) 1px,transparent 0) 0 0/28px 28px,linear-gradient(180deg,#fff 0,var(--tint) 100%);min-height:calc(100vh - 84px);display:flex;align-items:center;padding:40px 0 70px}
+.hc .in{max-width:860px;margin:0 auto;padding:0 32px;text-align:center;width:100%}
+.hc .eyebrow{margin-bottom:12px}
+.hc h1{margin-bottom:14px}
+.hc .lead-t{margin-bottom:30px}
+.box{position:relative;background:#fff;border:1.5px solid #D6E3FA;border-radius:24px;padding:18px 18px 16px;text-align:right;box-shadow:0 24px 60px rgba(11,95,223,.13)}
+.box .who{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-weight:700;font-size:16px}
+.box .who img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 8%;background:#FFF1E6;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.box .who span{color:var(--mute);font-weight:600;display:flex;align-items:center;gap:6px}
+.box .who span:before{content:"";width:8px;height:8px;border-radius:50%;background:#3DC46F}
+.box form{display:flex;gap:10px;align-items:center;border-bottom:1.5px solid var(--line);padding:6px 4px 14px;margin-bottom:14px}
+.box input{flex:1;border:0;outline:0;font:inherit;font-size:22px;color:var(--ink);background:none}
+.box form button{width:50px;height:50px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;flex:none}
+.box form button i{transform:scaleX(-1)}
+.box .qs{padding:0 4px}
+.under{display:flex;flex-direction:column;align-items:center;gap:22px;margin-top:30px}
+/* after a question: the answer opens inside the box and its buttons lead into the site */
+.box .log{max-height:min(46vh,420px);padding:0 4px 14px;margin-bottom:14px;border-bottom:1.5px solid var(--line)}
+.box .msg{font-size:17px}
+.chatting .box .qs{display:none}
+.chatting .hc h1{font-size:44px}.chatting .hc .lead-t{display:none}
+.back{display:none}
+@media(max-width:760px){
+.hc{min-height:calc(100svh - 64px);padding:22px 0 34px;align-items:flex-start}
+.hc .in{padding:0 16px}
+.hc h1{margin-bottom:10px}.hc .lead-t{margin-bottom:20px}
+.box{padding:12px 12px 12px;border-radius:20px}
+.box input{font-size:17px;min-width:0}
+.box form button{width:44px;height:44px}
+.box form{padding:4px 2px 12px;margin-bottom:12px}
+.box .qs{padding:0}
+.box .log{max-height:58svh}
+.chatting .hc h1{font-size:26px}
+.under{margin-top:22px;gap:16px}
+}
+</style></head><body>
+<header class="top"><div class="wrap nav"><img class="logo" src="assets/logo.png" alt="לבנת פורן - זכויות רפואיות">
+<ul><li>תחומי פעילות</li><li>מחלות וזכויות</li><li>סיפורי לקוחות</li><li>מגזין</li><li>אודות</li></ul>
+<a class="btn coral cta" href="#contact">לפגישה ללא עלות</a></div></header>
+<section class="hc"><div class="in">
+<span class="eyebrow hide">מומחים למימוש זכויות רפואיות מאז 2003</span>
+<h1 class="hide">חלית? נפצעת?<br><em>שאל אותנו מה מגיע לך</em></h1>
+<p class="lead-t hide">תשובה מיידית לכל שאלה על זכויות רפואיות, ופגישה עם מומחה ללא עלות.</p>
+<div class="box">
+<div class="who"><img data-live src="assets/av10.png" alt="">לבנת <span>זמינה עכשיו</span></div>
+<div class="log" id="log"></div>
+<form id="form"><input id="q" placeholder="כתוב כאן כל שאלה על הזכויות שלך..." autocomplete="off"><button aria-label="שלח"><i data-i="send"></i></button></form>
+<div class="qs">
+<a class="chip" href="#" data-q="נדחיתי בוועדה רפואית, מה עושים?">נדחיתי בוועדה רפואית, מה עושים עכשיו?</a>
+<a class="chip" href="#" data-q="איך מקבלים פטור ממס הכנסה?">אפשר לקבל פטור ממס הכנסה בגלל מצב רפואי?</a>
+<a class="chip" href="#" data-q="נפצעתי בתאונת עבודה">נפצעתי בעבודה. מה מגיע לי מביטוח לאומי?</a>
+<a class="chip" href="#" data-q="אבא שלי צריך סיעוד">אבא שלי צריך סיעוד. מאיפה מתחילים?</a></div>
+</div>
+<div class="under"><a class="btn coral meet" href="#contact">לפגישה עם מומחה זכויות ללא עלות<small>או התקשרו 03-5430302</small></a>
+<a class="down" href="#rest"><i data-i="arrow"></i> או המשיכו לגלול לאתר</a></div>
+</div></section>
+<div id="rest"></div>
+<script>window.HOME_SKIP=[]</script><script src="icons.js"></script><script src="home.js?v=2"></script><script src="hero-chat.js"></script><script src="site-kb.js?v=2"></script><script src="nav-chat.js?v=7"></script></body></html>
